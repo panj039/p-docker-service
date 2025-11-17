@@ -31,6 +31,8 @@ go.work
 dist/
 build/
 bin/
+*.zip
+*.tar.gz
 
 # Configuration files (uncomment if you want to ignore config)
 # docker-service-config.json

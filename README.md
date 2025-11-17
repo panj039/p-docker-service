@@ -12,6 +12,8 @@
 
 ## 安装
 
+### 从源码构建
+
 ```bash
 go build -o docker-service ./cmd/docker-service
 ```
@@ -21,6 +23,32 @@ go build -o docker-service ./cmd/docker-service
 ```bash
 go run ./cmd/docker-service
 ```
+
+### 构建发布版本
+
+使用提供的 PowerShell 脚本构建多平台发布版本：
+
+```powershell
+# 构建所有平台版本（默认输出到 dist 目录）
+.\scripts\build-release.ps1
+
+# 指定版本号
+.\scripts\build-release.ps1 -Version "1.0.0"
+
+# 指定输出目录
+.\scripts\build-release.ps1 -OutputDir "release"
+```
+
+脚本会为以下平台构建二进制文件：
+- Windows amd64 (.exe)
+- Linux amd64
+- macOS amd64
+- macOS arm64
+
+构建产物会打包为 zip（Windows）或 tar.gz（Linux/macOS）文件，包含：
+- 可执行文件
+- 示例配置文件
+- README 文档
 
 ## 配置
 
