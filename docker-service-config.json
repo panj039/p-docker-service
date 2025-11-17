@@ -1,0 +1,9 @@
+{
+  "all": [
+    "p-cert-renewer",
+    "p-network-proxy-trojan"
+  ],
+  "proxy": [
+    "p-network-proxy-trojan"
+  ]
+}
